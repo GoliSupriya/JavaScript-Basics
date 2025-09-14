@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Rest Parameters</title>
+    </head>
+    <body>
+        <script>
+            //Example 1
+            function openFridge(...foods){
+                console.log(...foods);
+            }
+            function getFood(...foods){
+                return foods;
+            }
+            const food1='pizza';
+            const food2='Handburger';
+            const food3='Juice';
+            const food4='French Fries';
+           
+            const foods=getFood(food1,food2,food3,food4);
+            console.log(foods);
+
+            //Example2
+            function sum(...numbers){
+                let result=0;
+                for(let number of numbers){
+                    result+=number;
+                }
+                return result;
+            }
+            const total=sum(1,2,3);
+            console.log(total);
+        </script>
+    </body>
+</html>

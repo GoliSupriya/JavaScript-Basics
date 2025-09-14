@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Static Keyword</title>
+    </head>
+    <body>
+        <script>
+
+            //Example 1
+            class MathUtil{
+                static PI=3.14159;
+
+                static getDiameter(radius){
+                    return radius*2;
+                }
+            }
+            console.log(MathUtil.PI);
+            console.log(MathUtil.getDiameter(10));
+
+            //Example 2
+            class User{
+                static userCount=0;
+
+                constructor(userName){
+                    this.userName=userName;
+                    User.userCount++;
+                }
+                static getUserCount(){
+                    console.log(`${User.userCount}`);
+                }
+                sayHello(){
+                    console.log(`hello , ny name is ${this.userName}`);
+                }
+            }
+            const user1=new User("Doreamon");
+            const user2=new User("Nobitha");
+
+            console.log(user1.userName);
+            console.log(user2.userName);
+            console.log(User.userCount);
+            User.getUserCount();
+        </script>
+    </body>
+</html>

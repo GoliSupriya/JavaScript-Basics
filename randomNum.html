@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Random Number Generator</title>
+    </head>
+    <body>
+
+        <button class="randomNum1">
+            Generate random Number 1
+        </button><br>
+        <p class="displayNumber"></p>
+        <button class="randomNum2">
+            Generate random Number 2
+        </button>
+        <p class="displayNumber1"></p>
+        <script>
+            let randomNum;
+            function generateRandom(){
+                randomNum=Math.random();
+                console.log(randomNum);
+                return randomNum;
+            }
+
+            function generateRandom1(){
+                let randomNum1=Math.random()*5;
+                console.log(randomNum1);
+                return randomNum1;
+            }
+        
+            document.querySelector('.randomNum1').addEventListener('click',()=>{
+                let num=generateRandom();
+                display(num);
+            });
+
+            document.querySelector('.randomNum2').addEventListener('click',()=>{
+                let num=generateRandom1();
+                display1(num);
+            });
+            
+            function display(num){
+                document.querySelector('.displayNumber').innerHTML=`<p>${num}</p>`;
+            }
+
+            function display1(num){
+                document.querySelector('.displayNumber1').innerHTML=`<p>${num}</p>`;
+            }
+           
+            
+            
+            
+            let randomNum2=Math.floor(Math.random()*5);
+            console.log(randomNum2);
+
+
+            const min=50;
+            const max=100;
+            let randomNum3=Math.floor(Math.random()*max)+min;
+            console.log(randomNum3);
+        </script>
+    </body>
+</html>

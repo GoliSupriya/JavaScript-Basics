@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Spread Operator</title>
+    </head>
+    <body>
+        <script>
+            //for numbers
+            let numbers=[1,2,3,4,5];
+            let max=Math.max(...numbers);
+            let min=Math.min(...numbers);
+
+            console.log(numbers);
+            console.log(min);
+            console.log(max);
+
+            //for strings
+            let username="Supriya";
+            let letters=[...username].join("-");
+            console.log(letters);
+
+            let fruits=['apple','orange','banana'];
+            let vegetables=['carrots','celery','potatoes'];
+            let newFruits=[...fruits,...vegetables,'eggs','milk'];
+            console.log(newFruits);
+        </script>
+    </body>
+</html>

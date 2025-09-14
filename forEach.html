@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>For each</title>
+    </head>
+    <body>
+        <script>
+
+            //Example 1
+            let numbers=[1,2,3,4,5];
+
+            numbers.forEach(square);
+            numbers.forEach(display);
+
+            function double(element,index,array){
+                array[index]=element*2;
+            }
+
+            function square(element,index,array){
+                array[index]=Math.pow(element,2);
+            }
+
+            function display(element){
+                console.log(element);
+            }
+
+            //Example 2
+            let fruits=["apple","orange","banana","coconut","grapes"];
+
+            fruits.forEach(capitalize);
+            fruits.forEach(display);
+
+            function upperCase(element,index,array){
+                array[index]=element.toUpperCase();
+            }
+
+            function capitalize(element,index,array){
+                array[index]=element.charAt(0).toUpperCase()+element.slice(1);
+            }
+
+            function display(element){
+                console.log(element);
+            }
+        </script>
+    </body>
+</html>

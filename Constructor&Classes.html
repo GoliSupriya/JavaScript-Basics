@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Constructor And Classes</title>
+    </head>
+    <body>
+        <script>
+
+            //Constructor
+            function Car(make,model,year,color){
+                this.make=make,
+                this.model=model,
+                this.year=year,
+                this.color=color
+            }
+
+            const car1=new Car("Ford","Mustang","2024","red");
+            console.log(car1.make);
+            console.log(car1.model);
+            console.log(car1.year);
+            console.log(car1.color);
+
+            //Classes
+            class Product{
+                constructor(name,price){
+                    this.name=name;
+                    this.price=price
+                }
+
+                displayProduct(){
+                    console.log(`product:${this.name}`);
+                    console.log(`Price:${this.price}`);
+                }
+            }
+
+            const product1=new Product("Shirt",19.99);
+            product1.displayProduct();
+        </script>
+    </body>
+</html>

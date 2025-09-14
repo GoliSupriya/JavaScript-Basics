@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM Practice</title>
+    </head>
+    <body>
+        <button>hello</button>
+        <button class="js-button">Second button</button>
+        <script>
+
+            console.log(document.querySelector('button').innerHTML);
+
+            document.querySelector('button').innerHTML='Click Me';
+
+            const buttonElement=document.querySelector('.js-button');
+            console.log(buttonElement);
+
+            /*
+            console.log(document.title);
+            document.title='changed';
+            console.log(document.body);
+            console.log(typeof document.body);
+            console.log(document.body.innerHtml);
+            document.body.innerHTML='<button>Click</button>';
+            document.body.innerHTML='hello';
+            document.title='DOM';
+            */
+        </script>
+    </body>
+</html>

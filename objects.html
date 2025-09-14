@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Objects</title>
+    </head>
+    <body>
+        <script>
+            const product={name:'socks',price:1000};
+            // Accessing object properties
+            console.log(product);
+            console.log(product.name);
+            console.log(product.price);
+
+            // Modifying object properties
+            product.name='cotton socks';
+            console.log(product.name);
+
+            // Adding new properties
+            product.color='white';
+            console.log(product);
+
+            // Deleting properties
+            delete product.price;
+            console.log(product);
+
+            //type of properties
+            console.log(typeof product.name);
+
+
+            //ways of accessing properties
+            const product2={
+                name:'shirt',
+                rating:{
+                    stars:4.5,
+                    count:87
+                },
+                fun: function(){//function inside object
+                    console.log("Hello");
+                }
+            };
+            
+            console.log(product2);
+            console.log(product2.name);
+            console.log(product2['name']);
+            console.log(product2.color);//undefined 
+            console.log(product2.rating);
+            product2.fun();
+
+            console.log(typeof console.log);
+
+            //Json object notation
+            console.log(JSON.stringify(product2));
+            console.log(typeof JSON.stringify(product2));
+            const jsonString=JSON.stringify(product2);
+            console.log(JSON.parse(jsonString));
+
+            //Methods of string
+            console.log('hello'.length);
+            console.log('hello'.toUpperCase());
+
+            const object1={message:'hello'};
+            const object2=object1;
+            object1.message='hi';
+            console.log(object1);
+            console.log(object2);
+            console.log(object1===object2); 
+            
+            const object3={message:'hi',price:799};
+            console.log(object1===object3); 
+
+            //const message=object3.message;
+            const{message,price}=object3;
+            console.log(message);
+            console.log(price);
+
+            const object4={message:message};
+            console.log(object4);
+        </script>
+    </body>
+</html>
